@@ -1,0 +1,288 @@
+.cart_icon{
+    height: 50px;
+    background-color: aqua;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* body{} */
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #427A76;
+    height: 15vh;
+    position: relative;
+}
+
+.header{
+    background-color: #F5E5E1;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+}
+
+#logo{
+    height: 50vh;
+}
+.navbar_right{
+    position: absolute;
+    right: 5%;
+}
+.navbar_right > i{
+    font-size:30px; color: white;
+    margin: 0.4vw;  
+}
+
+.navbar_right > div{position: relative;}
+
+.navbar_right > div > i{
+    font-size:30px; color: white;
+    margin: 0.4vw;  
+}
+
+.cart_count{
+    position: absolute;
+    transform: translate(50% , 50%);
+    left: 5%;
+    bottom: 227%;
+    color: #174143;
+    border-radius: 50%;
+    height: 20px; width: 20px;
+    background-color: #F9B487;
+    text-align: center;
+    
+}
+
+
+/* this style is for card btn */
+.card_btn{
+    border: 5px solid  #174143;
+    height: 15px;
+    width: 50px;
+    border-radius: 8px;
+    background-color: transparent;
+}
+
+#card_btn_container{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    bottom: 5vh;
+}
+
+/* card style */
+.card_area{
+    height: 60vh;
+    width: 60vw;
+    background-color: rgba(66, 122, 118, 0.5);
+    position: absolute;
+    transform: translate(-50%, -50%) ;
+    left: 50%;
+    top: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+.home_card1{
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: white;
+    font-size: 35px;
+    padding: 10px;
+    color: #174143;
+    border-radius: 30px; 
+}
+.home_card2{
+    display: inline-flex;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    gap: 20px;
+    color: #174143;
+
+}
+
+.home_card3{
+    color: black;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    color: #174143;
+
+}
+
+
+/* home page 2  */
+section{
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+}
+
+.div_for_head{
+    text-align: center;
+    padding-top: 2%;
+}
+#pg2_header{ 
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  color: #174143;
+  /* padding-top: 20%;  */
+  display: inline;
+  border-left: 10px solid transparent;
+  transform-origin: center;
+  transition: border 0.3s ease-in;
+  padding-left: 5px;
+} 
+#pg2_header:hover{border-left: 10px solid #F9B487;}
+
+
+/* mobile past */
+.mobile{
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    overflow-x: scroll;
+    scroll-snap-type: mandatory;    
+}
+.mobile::-webkit-scrollbar {
+  display: none;                /* for Chrome/Safari */
+}
+.mobile > div{
+    scroll-snap-align: center;
+}
+
+.mob_card_container{
+    text-align: center;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 20px;
+    color: #174143;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.mob_card_container > img{
+    height: 300px;
+}
+.mob_card_container > button{
+    padding: 4px;
+    border: 5px solid transparent ;
+    border-radius: 8px;
+    background-color: #174143;
+    width: 100px;
+    color: white;
+    text-align: center;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.mob_past_area{
+    border:2px solid #F5E5E1;
+    padding-bottom: 10px;
+    border-radius: 8px;
+    
+}
+.mob_past_area:hover{
+    box-shadow: 0px 0px 10px #F9B487;    
+}
+
+.error_img{
+    object-fit: contain;
+    overflow: hidden;
+}
+
+.select_div{
+    text-align: center;
+    margin: 20px;
+}
+.select_div > select{
+    width: 200px;
+    text-align: center;
+    color: #174143;
+    border:2px solid #174143;
+    border-radius: 3px;
+    font-size: 20px;
+}
+
+#float{
+    background-color: #F9B487;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    position: fixed;
+    bottom: 6vh;
+    right: 6vh;
+}
+#float > i{
+    color: white;
+    font-size: 50px;
+}
+#float > span{
+    font-size: 20px;
+    position: absolute;
+    top: 25%;
+    color: #F9B487;
+}
+
+
+
+
+
+
+
+/* style for mobile */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    background-color: #fff;
+    padding: 10px;
+  }
+
+
+  .cart_count{
+    left: -5%;   
+}
+.card_area{
+    height: 60vh;
+    width: 80vw;
+}
+
+.navbar_right > div > i{
+    font-size:30px; color: white;
+    margin: 0.4vw;  
+}
+.navbar_right > i{
+    /* font-size:30px; color: white;
+    margin: 0.4vw;   */
+    display: none;
+}
+}

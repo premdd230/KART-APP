@@ -1,0 +1,160 @@
+{
+  
+        "mobile":{
+            "Vivo":{
+                "product_id":"mobile_Vivo",
+                "model_name":"x60",
+                "price":19000,
+                "img":"./mobile_img/vivo_x60.jpg",
+                "color":"Red",
+                "discription":"",
+                "available": true,
+                "delivery": 4,
+                "key_word":["vivo", "x60", "red", 19000, "mobile"],
+                "key_out":"vivo x60 red color"},
+
+            "Oppo":{
+                "product_id":"mobile_Oppo",
+                "model_name":"Reno14",
+                "price":23000,
+                "img":"./mobile_img/oppo_reno14.jpg",
+                "color":"white",
+                "discription":"",
+                "available": true,
+                "delivery": 6,
+                "key_word":["oppo", "reno14", "white", 23000, "mobile"],
+                "key_out":"oppo reno14 white color"},
+
+            "Apple":{
+                "product_id":"mobile_Apple",
+                "model_name":"x17pro",
+                "price":90000,
+                "img":"./mobile_img/apple_ 17.jpg",
+                "color":"orange",
+                "discription":"",
+                "available": true,
+                "delivery": 5,
+                "key_word":["apple", "17", "orange", 90000, "mobile"],
+                "key_out":"apple 17 orange color"},
+
+            "Oneplus":{
+                "product_id":"mobile_Oneplus",
+                "model_name":"Nord5s",
+                "price":30000,
+                "img":"./mobile_img/one.jpg",
+                "color":"Ice blue",
+                "discription":"",
+                "available": true,
+                "delivery": 4,
+                "key_word":["oneplus", "Nord 5", "ice blue", 30000, "mobile"],
+                "key_out":"oneplus Nord 5 ice blue color"}
+    },
+
+        "shirt":{
+            "otto":{
+                "product_id":"shirt_otto",
+                "model_name":"formal-shirt",
+                "price":800,
+                "img":"./shirt_img/blue.jpg",
+                "color":"blue",
+                "discription":"",
+                "available": true,
+                "delivery": 3,
+                "key_word":["formal", "shirt", "blue", 800, "shirt"],
+                "key_out":"Otto formal shirt blue color"
+                },
+
+            "peter-england":{
+                "product_id":"shirt_peter-england",
+                "model_name":"special-edition",
+                "price":1100,
+                "img":"./shirt_img/blue and white.jpg",
+                "color":"blue and white",
+                "discription":"",
+                "available": true,
+                "delivery": 3,
+                "key_word":["special", "edition", "blue", "white", 1100, "shirt"],
+                "key_out":"Peter england special edition shirt"
+                },
+
+            "Van-Heusen":{
+                "product_id":"shirt_Van-Heusen",
+                "model_name":"Casual-shirt",
+                "price":950,
+                "img":"./shirt_img/white.jpg",
+                "color":"white",
+                "discription":"",
+                "available": true,
+                "delivery": 3,
+                "key_word":["casual", "shirt", "white", 950, "shirt"],
+                "key_out":"Van Heusen casual shirt white color"
+                },
+
+            "Allen-solly":{
+                "product_id":"shirt_Allen-solly",
+                "model_name":"slim-fit",
+                "price":1000,
+                "img":"./shirt_img/black.jpg",
+                "color":"black",
+                "discription":"",
+                "available": true,
+                "delivery": 3,
+                "key_word":["slim", "fit", "black", 1000, "shirt"],
+                "key_out":"Allen solly slim fit shirt black color"
+                }
+    },
+
+        "smart-watch":{
+            "Noise":{
+                "product_id":"smart-watch_Noise",
+                "model_name":"Noise-Pulse2",
+                "price":1399,
+                "img":"./watch_img/Noise.png",
+                "color":"Deep wine",
+                "discription":"Massive 1.85 display: See everyday data clearly under the brightest sun on the 1.85'' TFT LCD that sports 550 nits of brightness and the highest screen-to-body ratio.;BT calling: Talk directly to your loved ones from your wrist; manage calls, access your favourite contacts and dial from the dial pad.",
+                "available": true,
+                "delivery": 3,
+                "key_word":["slim", "fit", "black", 1000, "shirt"],
+                "key_out":"Allen solly slim fit shirt black color"
+                },
+    
+            "Fire-Boltt":{
+                "product_id":"smart-watch_Fire-Boltt",
+                "model_name":"Fire-Boltt-Ninja",
+                "price":999,
+                "img":"./watch_img/Fire boult.jpg",
+                "color":"wine",
+                "discription":"1.83 HD Display with Vivid Clarity - The Fire-Boltt Ninja Call Pro Plus Smartwatch features a stunning 46.48mm (1.83-inch) HD display with 280 NITS peak brightness, ensuring crystal-clear visuals and smooth readability even in bright sunlight. The vibrant colors enhance the user experience, making this smartwatch a stylish yet functional accessory.",
+                "available": true,
+                "delivery": 6,
+                "key_word":["slim", "fit", "black", 1000, "shirt"],
+                "key_out":"Allen solly slim fit shirt black color"
+                },
+
+            "Boat":{
+                "product_id":"smart-watch_Boat",
+                "model_name":"Ultima-Ember",
+                "price":1599,
+                "img":"./watch_img/Boult.jpg",
+                "color":"wine",
+                "discription":"1.83 HD Display with Vivid Clarity - The Fire-Boltt Ninja Call Pro Plus Smartwatch features a stunning 46.48mm (1.83-inch) HD display with 280 NITS peak brightness, ensuring crystal-clear visuals and smooth readability even in bright sunlight. The vibrant colors enhance the user experience, making this smartwatch a stylish yet functional accessory.",
+                "available": true,
+                "delivery": 5,
+                "key_word":["slim", "fit", "black", 1000, "shirt"],
+                "key_out":"Allen solly slim fit shirt black color"
+                },
+
+            "Fastrack":{
+                "product_id":"smart-watch_Fastrack",
+                "model_name":"Fastrack-Jupitor",
+                "price":1799,
+                "img":"./watch_img/fasttrack.jpg",
+                "color":"Blue",
+                "discription":"Enjoy a vibrant 1.38” display with 500 nits brightness and metallic bezel. A premium pick among smart watches for men, women, girls, and kids.",
+                "available": true,
+                "delivery": 4,
+                "key_word":["slim", "fit", "black", 1000, "shirt"],
+                "key_out":"Allen solly slim fit shirt black color"
+                }
+    } 
+}

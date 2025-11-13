@@ -1,0 +1,122 @@
+fond = Titan One
+
+icon from  = google icon refer w3s
+
+color pattern = https://colorhunt.co/palette/f5e5e1f9b487427a76174143
+
+peak = #F5E5E1
+orange = #F9B487
+teal = #427A76
+wedding = #174143
+
+logo maker = https://turbologo.com/app/generate?company_name=Kart&slogan=
+
+google icon for menu = menu(icon name)
+
+
+<!-- 
+    <input list="browsers"> <datalist id="browsers"> <option value="Chrome"> <option value="Firefox"> </datalist>
+    <details>
+  <summary>Select a fruit 🍎</summary>
+  <ul>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Orange</li>
+  </ul>
+</details> -->
+
+
+
+
+// previous code
+//getdata.mobile.apple
+console.log("Hello World");
+
+let getData;
+function fetchDataInCart() {
+    fetch("shop.json")
+    .then(res => res.json())
+    .then(data => {
+            getData = data;
+            console.log(data.mobile.Vivo);
+            let getCartDetails = localStorage.getItem("cartDetails");
+            console.log("local storage details " + getCartDetails);
+            let seperate = getCartDetails.split(",")
+            console.log(seperate);
+
+            let temp =[];
+
+
+
+            seperate.forEach(e=>{
+                let val = e.split("_");
+                console.log(data);
+                
+                console.log(val[0] + " / "+val[1]);
+
+                let branName = val[1]; 
+                let modelName = data[val[0]][val[1]].model_name;
+                let color = data[val[0]][val[1]].color;
+                let price = data[val[0]][val[1]].price;
+                let url = data[val[0]][val[1]].img;
+
+                let quantity = 1 ;
+                
+                temp.push(modelName);
+                console.log("temp check ++++ => " + temp);
+
+                console.log(url);
+                
+                
+                if (temp.includes(modelName)) {
+                    
+                        let element = document.querySelector(`#${modelName}`);
+
+                        if (element) {
+                            let count = parseInt(element.innerHTML) || 0; // convert to number safely
+                            count += 1;
+                            element.innerHTML = count; // ✅ update back to HTML
+                            console.log(`Updated count for ${modelName}: ${count}`);
+                        } else {
+                            quantity = 1;
+                        }           
+                } 
+                
+                console.log(`name:${branName} \n modelname: ${modelName} \n color:${color} \n price${price} \n quantity ${quantity}`);
+                document.querySelector(".container").innerHTML += `
+                <div class="img_container">
+                        <div>
+                            <img src="${url}" alt="boult">
+                        </div>
+
+                        <div>
+                            <h2>${branName}</h2>
+                            <h3>${modelName}</h3>
+                            <p>${color}</p>
+                        </div>
+                    </div>
+
+                    <div class="cart_btn_conatiner">
+                        <button>-</button><p>Quantity: <span id="${modelName}">${quantity}</span></p><button>+</button>
+                    </div>
+
+                    <div>
+                        <p>price: ${price}</p>
+                    </div>`  ;
+                
+            })// this is for each close area
+                    
+    })
+    .catch(err => console.log(err)
+    )
+}
+
+
+
+fetchDataInCart()
+
+
+
+
+
+

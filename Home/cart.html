@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <!-- goole icon -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <header>Your Cart</header>
+    <section class="cart_details_main">
+            <h1>Product Details: </h1>
+
+            <div class="container">
+                
+                                <div class="pack_img">
+                                        <img src="./brand_image/packing.gif" alt="packing">
+                                </div>
+
+            </div>
+    </section>
+
+    <footer>
+        <div class="form_container">
+                <form onsubmit="buySubmit()">
+                        <label for="name">Name: </label> <input type="text" required><br>
+                        <label for="email">Email: </label> <input type="email" id="email" required><br>
+                        <label for="m_number">Mobile number: </label> <input type="tel" id="m_number" required><br>
+                        <label for="address">Address: </label> <textarea id="address" required rows="4"></textarea><br>
+                        <label for="info">Delivery Instruction: </label> <textarea required id="info" rows="3"></textarea><br>
+                        <label for="gross_total">Payable Amount: </label> <input id="gross_total" type="number" required readonly> <br>
+                        <input type="submit" id="buyAll" value="BuyAll"><br>
+                        <input type="button" id="clearAll" value="ClearAll"><br>
+                        <a href="./index.html" target="_self">Back to Home</a>
+                </form>  
+        </div>     
+    </footer>
+
+<script src="./cart.js"></script>
+</body>
+</html>
